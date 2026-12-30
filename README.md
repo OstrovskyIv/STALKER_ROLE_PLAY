@@ -65,7 +65,7 @@ npm run dev
 
 An atmospheric web portal and interactive PDA encyclopedia built for the **Last Zone: S.T.A.L.K.E.R. RP** (DayZ) roleplay server. Engineered using **Feature-Sliced Design (FSD)** with a strong focus on smooth animations, asset preloading, and responsive UI.
 
-🔗 **Live Demo:** [Open Last Zone Portal](https://github.io)
+🔗 **Live Demo:** [Open Last Zone Portal](https://ostrovskyiv.github.io/STALKER_ROLE_PLAY/)
 
 ---
 
