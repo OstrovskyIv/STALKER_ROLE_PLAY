@@ -11,7 +11,7 @@
 
 Атмосферный веб-портал и интерактивный КПК-справочник для ролевого игрового проекта **Last Zone: S.T.A.L.K.E.R. RP** (DayZ). Проект построен по архитектуре **Feature-Sliced Design (FSD)** с акцентом на производительность, кастомные анимации и удобную навигацию.
 
-🔗 **Live Demo:** [Открыть портал Last Zone](https://github.io)
+🔗 **Live Demo:** [Открыть портал Last Zone](https://ostrovskyiv.github.io/STALKER_ROLE_PLAY/)
 
 ---
 
